@@ -4,12 +4,12 @@
       <div class="sidebar-logo min-w-[2.5rem]">
         <div class="sidebar-logo-ring">
           <div class="sidebar-logo-inner">
-            <img src="/icon.png" alt="Lunali" class="sidebar-logo-img" />
+            <img src="/icon.png" alt="CONTRERAS" class="sidebar-logo-img" />
           </div>
         </div>
       </div>
       <Transition name="fade-text">
-        <span v-show="expanded" class="font-display font-semibold text-lg whitespace-nowrap" style="color: var(--text-primary);">Lunali</span>
+        <span v-show="expanded" class="font-display font-semibold text-lg whitespace-nowrap" style="color: var(--text-primary);">CONTRERAS</span>
       </Transition>
     </div>
 
@@ -72,7 +72,7 @@ defineEmits(['toggleTheme', 'logout'])
   width: 100%; height: 100%;
   border-radius: 50%;
   padding: 2px;
-  background: linear-gradient(135deg, #e88aac, #d46a8a, #b84a6a);
+  background: linear-gradient(135deg, #2563eb, #1d4ed8, #3b82f6);
 }
 .sidebar-logo-inner {
   width: 100%; height: 100%;

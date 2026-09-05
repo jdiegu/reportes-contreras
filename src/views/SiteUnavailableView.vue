@@ -12,10 +12,10 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-14 sm:h-16">
           <div class="flex items-center gap-2.5">
-            <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden shrink-0 ring-2 header-logo-ring">
-              <img src="/icon.png" alt="Lunali" class="w-full h-full object-cover" />
+            <div class="w-8 h-8 sm:w-9 sm:h-9 overflow-hidden shrink-0 ring-2 header-logo-ring">
+              <img src="/icon.png" alt="CONTRERAS" class="w-full h-full object-cover" />
             </div>
-            <span class="font-display text-lg sm:text-xl font-bold" style="color: var(--text-primary);">Lunali</span>
+            <span class="font-display text-lg sm:text-xl font-bold" style="color: var(--text-primary);">CONTRERAS</span>
           </div>
           <div class="flex items-center gap-2">
             <button @click="toggleTheme" class="icon-btn" :title="isDark ? 'Modo claro' : 'Modo oscuro'">
@@ -49,7 +49,7 @@
           <div class="logo-container mx-auto my-6 sm:my-7">
             <div class="logo-ring">
               <div class="logo-inner">
-                <img src="/icon.png" alt="Lunali" class="logo-img" />
+                <img src="/icon.png" alt="CONTRERAS" class="logo-img" />
               </div>
             </div>
             <div class="logo-glow"></div>
@@ -106,8 +106,8 @@
       <div class="max-w-5xl mx-auto px-5 py-3.5 sm:py-4">
         <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
           <div class="flex items-center gap-2">
-            <img src="/icon.png" alt="Lunali" class="w-5 h-5 rounded object-cover" style="border-radius: 0.25rem" />
-            <span class="text-[13px] font-bold tracking-tight footer-brand">Lunali Studio</span>
+            <img src="/icon.png" alt="CONTRERAS" class="w-5 h-5 rounded object-cover" style="border-radius: 0.25rem" />
+            <span class="text-[13px] font-bold tracking-tight footer-brand">CONTRERAS</span>
           </div>
           <div class="w-px h-4" :style="{ background: 'var(--border-color)' }"></div>
           <span class="text-xs footer-dot">Sistema de reportes</span>
@@ -257,8 +257,8 @@ onMounted(async () => {
   gap: 0.5rem;
   padding: 0.375rem 0.875rem;
   border-radius: 9999px;
-  border: 1px solid rgba(196, 90, 122, 0.14);
-  background: rgba(196, 90, 122, 0.05);
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  background: rgba(37, 99, 235, 0.05);
 }
 .status-badge .status-dot {
   width: 8px;
@@ -298,50 +298,65 @@ onMounted(async () => {
 .logo-ring {
   width: 100%;
   height: 100%;
-  border-radius: 50%;
   padding: 3px;
-  background: linear-gradient(135deg, #e88aac, #d46a8a, #b84a6a);
+  background: var(--rose-gradient);
   position: relative;
   z-index: 1;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  border-radius: 0.375rem;
 }
 .logo-inner {
   width: 100%;
   height: 100%;
-  border-radius: 50%;
   overflow: hidden;
   background: var(--bg-page);
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 6px;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  border-radius: 0.375rem;
 }
 .logo-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 50%;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
 }
 .logo-glow {
   position: absolute;
-  inset: -12px;
+  inset: -14px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(196, 90, 122, 0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.18) 0%, transparent 70%);
   z-index: 0;
+  animation: glow-pulse 4s ease-in-out infinite;
 }
 .logo-ring-outer {
   position: absolute;
   inset: -6px;
-  border-radius: 50%;
-  border: 1px solid rgba(196, 90, 122, 0.1);
+  border-radius: 0.375rem;
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+@keyframes glow-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.9;
+  }
 }
 
 .unavailable-title {
-  font-family: "Playfair Display", Georgia, serif;
-  font-weight: 700;
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-weight: 800;
   line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 .gradient-text {
-  background: linear-gradient(135deg, var(--rose-primary), #d46a8a, #e88aac);
+  background: linear-gradient(135deg, var(--rose-primary), #2563eb, #60a5fa);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -361,8 +376,8 @@ onMounted(async () => {
   gap: 0.875rem;
   padding: 1rem 1.25rem;
   border-radius: 0.875rem;
-  border: 1px solid rgba(196, 90, 122, 0.14);
-  background: rgba(196, 90, 122, 0.04);
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  background: rgba(37, 99, 235, 0.04);
 }
 .reason-icon {
   width: 2.25rem;
@@ -372,7 +387,7 @@ onMounted(async () => {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  background: rgba(196, 90, 122, 0.09);
+  background: rgba(37, 99, 235, 0.09);
   color: var(--rose-primary);
 }
 .reason-label {
@@ -416,11 +431,11 @@ onMounted(async () => {
   cursor: pointer;
   text-decoration: none;
   transition: all 0.3s ease;
-  box-shadow: 0 6px 20px rgba(196, 90, 122, 0.3);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.3);
 }
 .group-cta:hover {
   transform: translateY(-1px);
-  box-shadow: 0 8px 26px rgba(196, 90, 122, 0.4);
+  box-shadow: 0 8px 26px rgba(37, 99, 235, 0.4);
 }
 .group-cta:active {
   transform: translateY(0);
@@ -452,6 +467,8 @@ onMounted(async () => {
 }
 .header-logo-ring {
   --tw-ring-color: var(--rose-primary);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  border-radius: 0.375rem;
 }
 .logout-pill {
   display: flex;

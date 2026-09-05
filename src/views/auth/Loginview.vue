@@ -14,336 +14,336 @@
       <div class="shape s1">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s2">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s3">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s4">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s5">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s6">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s7">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s8">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s9">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s10">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s11">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s12">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s13">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s14">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s15">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s16">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s17">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s18">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s19">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s20">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s21">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s22">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s23">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s24">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s25">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s26">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s27">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s28">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s29">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s30">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s31">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s32">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s33">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s34">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s35">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s36">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s37">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s38">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s39">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s40">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s41">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s42">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s43">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s44">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s45">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s46">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s47">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
       <div class="shape s48">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+            d="M12 2l8.66 5v10L12 22l-8.66-5V7z"
           />
         </svg>
       </div>
@@ -351,62 +351,96 @@
       <div class="shape h1">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            d="M8 3a5 5 0 00-5 5v8a5 5 0 005 5h8a5 5 0 005-5V8a5 5 0 00-5-5H8zm0 2a3 3 0 00-3 3v8a3 3 0 003 3h8a3 3 0 003-3V8a3 3 0 00-3-3H8z"
+            fill-rule="evenodd"
           />
         </svg>
       </div>
       <div class="shape h2">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            d="M8 3a5 5 0 00-5 5v8a5 5 0 005 5h8a5 5 0 005-5V8a5 5 0 00-5-5H8zm0 2a3 3 0 00-3 3v8a3 3 0 003 3h8a3 3 0 003-3V8a3 3 0 00-3-3H8z"
+            fill-rule="evenodd"
           />
         </svg>
       </div>
       <div class="shape h3">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            d="M8 3a5 5 0 00-5 5v8a5 5 0 005 5h8a5 5 0 005-5V8a5 5 0 00-5-5H8zm0 2a3 3 0 00-3 3v8a3 3 0 003 3h8a3 3 0 003-3V8a3 3 0 00-3-3H8z"
+            fill-rule="evenodd"
           />
         </svg>
       </div>
       <div class="shape h4">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            d="M8 3a5 5 0 00-5 5v8a5 5 0 005 5h8a5 5 0 005-5V8a5 5 0 00-5-5H8zm0 2a3 3 0 00-3 3v8a3 3 0 003 3h8a3 3 0 003-3V8a3 3 0 00-3-3H8z"
+            fill-rule="evenodd"
           />
         </svg>
       </div>
       <div class="shape h5">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            d="M8 3a5 5 0 00-5 5v8a5 5 0 005 5h8a5 5 0 005-5V8a5 5 0 00-5-5H8zm0 2a3 3 0 00-3 3v8a3 3 0 003 3h8a3 3 0 003-3V8a3 3 0 00-3-3H8z"
+            fill-rule="evenodd"
           />
         </svg>
       </div>
       <div class="shape h6">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            d="M8 3a5 5 0 00-5 5v8a5 5 0 005 5h8a5 5 0 005-5V8a5 5 0 00-5-5H8zm0 2a3 3 0 00-3 3v8a3 3 0 003 3h8a3 3 0 003-3V8a3 3 0 00-3-3H8z"
+            fill-rule="evenodd"
           />
         </svg>
       </div>
       <div class="shape h7">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            d="M8 3a5 5 0 00-5 5v8a5 5 0 005 5h8a5 5 0 005-5V8a5 5 0 00-5-5H8zm0 2a3 3 0 00-3 3v8a3 3 0 003 3h8a3 3 0 003-3V8a3 3 0 00-3-3H8z"
+            fill-rule="evenodd"
           />
         </svg>
       </div>
       <div class="shape h8">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path
-            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            d="M8 3a5 5 0 00-5 5v8a5 5 0 005 5h8a5 5 0 005-5V8a5 5 0 00-5-5H8zm0 2a3 3 0 00-3 3v8a3 3 0 003 3h8a3 3 0 003-3V8a3 3 0 00-3-3H8z"
+            fill-rule="evenodd"
           />
         </svg>
       </div>
     </div>
 
     <div class="grid-dots pointer-events-none" aria-hidden="true"></div>
+
+    <!-- Trazos de circuito -->
+    <div class="circuit-lines pointer-events-none" aria-hidden="true">
+      <svg class="trace trace-1" viewBox="0 0 300 300" fill="none" preserveAspectRatio="none">
+        <path class="tr-base" d="M0 60H110V180H260V260" />
+        <path class="tr-flow" d="M0 60H110V180H260V260" />
+        <circle class="tr-node" cx="110" cy="180" r="6" />
+        <circle class="tr-node" cx="260" cy="260" r="6" />
+        <rect x="96" y="166" width="28" height="28" transform="rotate(45 110 180)" class="tr-chip" />
+      </svg>
+
+      <svg class="trace trace-2" viewBox="0 0 300 300" fill="none" preserveAspectRatio="none">
+        <path class="tr-base" d="M40 300V200H180V60H300" />
+        <path class="tr-flow" d="M40 300V200H180V60H300" />
+        <circle class="tr-node" cx="180" cy="200" r="6" />
+        <circle class="tr-node" cx="300" cy="60" r="6" />
+        <rect x="168" y="188" width="24" height="24" transform="rotate(45 180 200)" class="tr-chip" />
+      </svg>
+
+      <svg class="trace trace-3" viewBox="0 0 300 300" fill="none" preserveAspectRatio="none">
+        <path class="tr-base" d="M300 240H210V90H120V0" />
+        <path class="tr-flow" d="M300 240H210V90H120V0" />
+        <circle class="tr-node" cx="210" cy="90" r="5" />
+        <circle class="tr-node" cx="120" cy="0" r="5" />
+      </svg>
+    </div>
 
     <!-- Contenido -->
     <div class="flex-1 flex items-center justify-center p-3 sm:p-4 relative z-10">
@@ -422,7 +456,7 @@
             >
               <div class="logo-ring">
                 <div class="logo-inner">
-                  <img src="/icon.png" alt="Lunali" class="logo-img" />
+                  <img src="/icon.png" alt="CONTRERAS" class="logo-img" />
                 </div>
               </div>
 
@@ -430,7 +464,7 @@
             </a>
           </div>
 
-          <h1 class="login-title text-3xl sm:text-4xl mb-1">Lunali</h1>
+          <h1 class="login-title text-3xl sm:text-4xl mb-1">CONTRERAS</h1>
 
           <p class="text-sm sm:text-base login-subtitle">Sistema de reportes</p>
         </div>
@@ -845,12 +879,12 @@
           <div class="flex items-center gap-2.5">
             <img
               src="/icon.png"
-              alt="Lunali"
+              alt="CONTRERAS"
               class="w-7 h-7 rounded-lg object-cover shadow-sm"
               style="border-radius: 0.5rem"
             />
             <span class="text-[15px] font-bold tracking-tight" style="color: var(--text-primary)">
-              Lunali Studio
+              CONTRERAS
             </span>
           </div>
 
@@ -862,7 +896,7 @@
             style="
               background: var(--rose-gradient);
               color: white;
-              box-shadow: 0 4px 14px rgba(196, 90, 122, 0.3);
+              box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
             "
           >
             <svg class="w-3.5 h-3.5 transition-transform group-hover:rotate-6" viewBox="0 0 24 24" fill="currentColor">
@@ -1006,6 +1040,11 @@ async function handleRegister() {
   background: var(--bg-page);
 }
 
+.bg-orbs {
+  --info: #2563eb;
+  --success: #1d4ed8;
+}
+
 .bg-orbs .orb {
   position: absolute;
   border-radius: 50%;
@@ -1017,7 +1056,7 @@ async function handleRegister() {
   height: 500px;
   top: -15%;
   right: -10%;
-  background: var(--rose-primary);
+  background: var(--primary-gradient);
   opacity: 0.07;
   animation: orb-drift 18s ease-in-out infinite alternate;
 }
@@ -1027,7 +1066,7 @@ async function handleRegister() {
   height: 400px;
   bottom: -10%;
   left: -8%;
-  background: var(--rose-primary);
+  background: var(--primary-gradient);
   opacity: 0.05;
   animation: orb-drift 22s ease-in-out infinite alternate-reverse;
 }
@@ -1038,7 +1077,7 @@ async function handleRegister() {
   top: 30%;
   left: 20%;
   background: var(--info);
-  opacity: 0.04;
+  opacity: 0.05;
   animation: orb-drift 15s ease-in-out infinite alternate;
 }
 
@@ -1068,6 +1107,12 @@ async function handleRegister() {
 
 .floating-shapes .shape {
   position: absolute;
+}
+
+.floating-shapes {
+  --warning: var(--rose-light);
+  --info: var(--rose-primary);
+  --success: var(--rose-300);
 }
 
 .floating-shapes .shape svg {
@@ -1610,13 +1655,102 @@ async function handleRegister() {
 .grid-dots {
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(
-    circle,
-    var(--rose-primary) 0.8px,
-    transparent 0.8px
-  );
-  background-size: 48px 48px;
-  opacity: 0.035;
+  background-image:
+    linear-gradient(var(--primary) 1px, transparent 1px),
+    linear-gradient(90deg, var(--primary) 1px, transparent 1px),
+    radial-gradient(circle, var(--primary) 1px, transparent 1px);
+  background-size: 48px 48px, 48px 48px, 12px 12px;
+  opacity: 0.045;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 0%, transparent 75%);
+  mask-image: radial-gradient(ellipse at center, #000 0%, transparent 75%);
+}
+
+.circuit-lines {
+  position: absolute;
+  inset: 0;
+  opacity: 0.7;
+}
+
+.circuit-lines .trace {
+  position: absolute;
+  overflow: visible;
+}
+
+.circuit-lines .trace-1 {
+  top: -4%;
+  right: -6%;
+  width: 42vw;
+  height: 46vh;
+  min-width: 260px;
+}
+
+.circuit-lines .trace-2 {
+  bottom: -6%;
+  left: -8%;
+  width: 46vw;
+  height: 48vh;
+  min-width: 260px;
+  transform: rotate(6deg);
+}
+
+.circuit-lines .trace-3 {
+  top: 34%;
+  left: 38%;
+  width: 34vw;
+  height: 40vh;
+  min-width: 220px;
+  opacity: 0.45;
+  transform: rotate(-3deg);
+}
+
+.circuit-lines .tr-base {
+  stroke: var(--primary);
+  stroke-width: 1.5;
+  fill: none;
+  opacity: 0.14;
+}
+
+.circuit-lines .tr-flow {
+  stroke: var(--primary);
+  stroke-width: 1.5;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 4 16;
+  opacity: 0.55;
+  animation: tr-flow 1.6s linear infinite;
+}
+
+.circuit-lines .tr-node {
+  fill: var(--primary);
+  opacity: 0.7;
+  animation: node-pulse 3s ease-in-out infinite;
+}
+
+.circuit-lines .tr-chip {
+  fill: transparent;
+  stroke: var(--primary);
+  stroke-width: 1.2;
+  opacity: 0.6;
+  shape-rendering: crispEdges;
+}
+
+@keyframes tr-flow {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+@keyframes node-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 4px var(--primary));
+  }
 }
 
 .animate-slide-up {
@@ -1651,28 +1785,32 @@ async function handleRegister() {
 .logo-ring {
   width: 100%;
   height: 100%;
-  border-radius: 50%;
   padding: 3px;
 
-  background: linear-gradient(135deg, #e88aac, #d46a8a, #b84a6a, #e88aac);
+  background: var(--primary-gradient);
 
-  background-size: 300% 300%;
-  animation: ring-rotate 6s ease-in-out infinite;
+  background-size: 250% 250%;
+  animation: ring-rotate 8s ease-in-out infinite;
 
   position: relative;
   z-index: 1;
 
-
   isolation: isolate;
+
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  border-radius: 0.5rem;
+
+  animation:
+    ring-rotate 8s ease-in-out infinite,
+    logo-float 5s ease-in-out infinite;
 }
 
 .logo-ring::before {
   content: "";
 
   position: absolute;
-  inset: -4px;
+  inset: -5px;
 
-  border-radius: 50%;
   padding: 2px;
 
   background: conic-gradient(
@@ -1681,11 +1819,11 @@ async function handleRegister() {
     transparent 0deg,
     transparent 48deg,
 
-    #b84a6a 68deg,
-    #e88aac 82deg,
+    #1d4ed8 68deg,
+    #60a5fa 82deg,
     #ffffff 94deg,
-    #e88aac 106deg,
-    #b84a6a 122deg,
+    #60a5fa 106deg,
+    #1d4ed8 122deg,
 
     transparent 145deg,
     transparent 360deg
@@ -1711,8 +1849,8 @@ async function handleRegister() {
 
   z-index: -1;
 
-  filter: drop-shadow(0 0 3px rgba(232, 138, 172, 0.55))
-    drop-shadow(0 0 9px rgba(232, 138, 172, 0.22));
+  filter: drop-shadow(0 0 3px rgba(59, 130, 246, 0.55))
+    drop-shadow(0 0 9px rgba(59, 130, 246, 0.22));
 
   pointer-events: none;
 }
@@ -1721,15 +1859,14 @@ async function handleRegister() {
   content: "";
 
   position: absolute;
-  inset: -2px;
+  inset: -3px;
 
-  border-radius: 50%;
   padding: 1px;
 
   background: conic-gradient(
     from 180deg,
     transparent,
-    rgba(232, 138, 172, 0.35),
+    rgba(59, 130, 246, 0.35),
     transparent 30%
   );
 
@@ -1796,10 +1933,20 @@ async function handleRegister() {
   }
 }
 
+@keyframes logo-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
 .logo-inner {
   width: 100%;
   height: 100%;
-  border-radius: 50%;
   overflow: hidden;
 
   background: var(--bg-page);
@@ -1808,10 +1955,34 @@ async function handleRegister() {
   align-items: center;
   justify-content: center;
 
-  padding: 4px;
+  padding: 5px;
 
   position: relative;
   z-index: 2;
+
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  border-radius: 0.5rem;
+}
+
+.logo-inner::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: repeating-linear-gradient(
+    0deg,
+    transparent 0px,
+    transparent 4px,
+    rgba(59, 130, 246, 0.08) 4px,
+    rgba(59, 130, 246, 0.08) 5px
+  );
+
+  pointer-events: none;
+
+  z-index: 3;
+
+  opacity: 0.6;
 }
 
 .logo-img {
@@ -1819,22 +1990,23 @@ async function handleRegister() {
   height: 100%;
 
   object-fit: cover;
-  border-radius: 50%;
 
   position: relative;
   z-index: 2;
+
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
 }
 
 .logo-glow {
   position: absolute;
-  inset: -12px;
+  inset: -16px;
 
   border-radius: 50%;
 
   background: radial-gradient(
     circle,
-    rgba(196, 90, 122, 0.24) 0%,
-    rgba(196, 90, 122, 0.1) 30%,
+    rgba(37, 99, 235, 0.28) 0%,
+    rgba(37, 99, 235, 0.12) 32%,
     transparent 70%
   );
 
@@ -1859,10 +2031,12 @@ async function handleRegister() {
 }
 
 .login-title {
-  font-family: "Playfair Display", Georgia, serif;
-  font-weight: 700;
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 
-  background: linear-gradient(135deg, var(--rose-primary), #d46a8a);
+  background: linear-gradient(135deg, var(--primary), #1d4ed8);
 
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -1871,7 +2045,11 @@ async function handleRegister() {
 
 .login-subtitle {
   color: var(--text-muted);
-  letter-spacing: 0.03em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
 }
 
 .login-card {
@@ -1883,7 +2061,7 @@ async function handleRegister() {
 
   box-shadow:
     0 1px 3px rgba(0, 0, 0, 0.04),
-    0 4px 24px rgba(196, 90, 122, 0.06),
+    0 4px 24px rgba(37, 99, 235, 0.06),
     0 12px 48px rgba(0, 0, 0, 0.03);
 
   backdrop-filter: blur(12px);
@@ -1938,10 +2116,10 @@ async function handleRegister() {
 .login-card:hover {
   box-shadow:
     0 1px 3px rgba(0, 0, 0, 0.04),
-    0 8px 32px rgba(196, 90, 122, 0.1),
+    0 8px 32px rgba(37, 99, 235, 0.1),
     0 16px 56px rgba(0, 0, 0, 0.04);
 
-  border-color: rgba(196, 90, 122, 0.15);
+  border-color: rgba(37, 99, 235, 0.15);
 }
 
 .dark .login-card {
@@ -1954,7 +2132,7 @@ async function handleRegister() {
 .dark .login-card:hover {
   box-shadow:
     0 1px 3px rgba(0, 0, 0, 0.2),
-    0 8px 32px rgba(232, 138, 172, 0.08),
+    0 8px 32px rgba(59, 130, 246, 0.1),
     0 16px 56px rgba(0, 0, 0, 0.15);
 }
 
@@ -1979,7 +2157,7 @@ async function handleRegister() {
   background: var(--rose-primary);
   color: white;
 
-  box-shadow: 0 2px 10px rgba(196, 90, 122, 0.35);
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.35);
 }
 
 .tab-inactive {
@@ -1989,7 +2167,7 @@ async function handleRegister() {
 
 .tab-inactive:hover {
   color: var(--text-secondary);
-  background: rgba(196, 90, 122, 0.05);
+  background: rgba(37, 99, 235, 0.05);
 }
 
 .field {
@@ -2056,7 +2234,7 @@ async function handleRegister() {
 .field-input:focus {
   border-color: var(--rose-primary);
 
-  box-shadow: 0 0 0 3px rgba(196, 90, 122, 0.1);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
 
   background: var(--bg-card);
 }
@@ -2200,7 +2378,7 @@ async function handleRegister() {
 }
 
 .submit-btn:hover {
-  box-shadow: 0 6px 24px rgba(196, 90, 122, 0.4);
+  box-shadow: 0 6px 24px rgba(37, 99, 235, 0.4);
 
   transform: translateY(-1px);
 }
@@ -2208,7 +2386,7 @@ async function handleRegister() {
 .submit-btn:active {
   transform: translateY(0);
 
-  box-shadow: 0 2px 12px rgba(196, 90, 122, 0.3);
+  box-shadow: 0 2px 12px rgba(37, 99, 235, 0.3);
 }
 
 .submit-btn:disabled {
@@ -2260,6 +2438,8 @@ async function handleRegister() {
   .logo-glow,
   .bg-orbs .orb,
   .floating-shapes .shape,
+  .circuit-lines .tr-flow,
+  .circuit-lines .tr-node,
   .animate-slide-up {
     animation: none !important;
   }
